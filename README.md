@@ -106,23 +106,6 @@ flutter run
 4. Update status: In Progress, Continue, atau Stop
 5. Tambah notes/refleksi jika diperlukan
 
-### Exclude `.cursor/` Secara Lokal
-
-Jika Anda menggunakan Cursor IDE dan tidak ingin folder `.cursor/` ter-upload ke repository:
-
-1. Tambahkan ke `.git/info/exclude`:
-```bash
-echo ".cursor/" >> .git/info/exclude
-```
-
-2. Atau edit manual file `.git/info/exclude` dan tambahkan:
-```
-# Cursor IDE (local only)
-.cursor/
-```
-
-**Note**: File `.git/info/exclude` adalah local git exclude yang tidak di-commit ke repository, berbeda dengan `.gitignore` yang dibagikan ke semua developer.
-
 ## Limitasi
 
 - **Hanya bisa digunakan di satu perangkat**: Data disimpan secara lokal menggunakan Hive, sehingga tidak tersinkronisasi antar perangkat. Jika Anda ganti perangkat, data akan hilang.
